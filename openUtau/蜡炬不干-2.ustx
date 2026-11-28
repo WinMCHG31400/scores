@@ -303,7 +303,7 @@ tempos:
 - position: 0
   bpm: 120
 tracks:
-- singer: Aikie_ML_v201
+- singer: MEDIUM5·Stardust
   phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
   renderer_settings:
     renderer: DIFFSINGER
@@ -316,6 +316,14 @@ tracks:
   track_expressions: []
   voice_color_names:
   - ""
+  - Airy
+  - Bright
+  - Cool
+  - Dark
+  - Emotional
+  - Power
+  - Solid
+  - Sweet
 voice_parts:
 - duration: 208800
   name: New Part
@@ -1453,7 +1461,9 @@ voice_parts:
     vibrato: {length: 0, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
     tuning: 0
     phoneme_expressions: []
-    phoneme_overrides: []
+    phoneme_overrides:
+    - index: 2
+      offset: -752
   - position: 79440
     duration: 240
     tone: 71
@@ -1663,7 +1673,11 @@ voice_parts:
     vibrato: {length: 0, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
     tuning: 0
     phoneme_expressions: []
-    phoneme_overrides: []
+    phoneme_overrides:
+    - index: 2
+      offset: -60
+    - index: 3
+      offset: -24
   - position: 85680
     duration: 960
     tone: 62
@@ -1793,7 +1807,9 @@ voice_parts:
     vibrato: {length: 0, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
     tuning: 0
     phoneme_expressions: []
-    phoneme_overrides: []
+    phoneme_overrides:
+    - index: 1
+      offset: -158
   - position: 90480
     duration: 480
     tone: 67
@@ -1832,11 +1848,13 @@ voice_parts:
     vibrato: {length: 0, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
     tuning: 0
     phoneme_expressions: []
-    phoneme_overrides: []
+    phoneme_overrides:
+    - index: 2
+      offset: -393
   - position: 92880
     duration: 240
     tone: 66
-    lyric: 潦[q i]
+    lyric: qi
     pitch:
       data:
       - {x: -40, y: 0, shape: io}

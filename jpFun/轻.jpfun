@@ -1,0 +1,78 @@
+@set(numberfont='Cascadia Mono', Consolas, 'Liberation Mono', 'Noto Sans Mono', monospace)
+@set(font=霞鹜文楷 Medium)
+@page(width=800px, height=1290px, top=50px, bottom=50px, left=50px, right=50px)
+H.title 轻
+H.subtitle 《我的三体》第四季主题曲 - 刘雪茗
+H.author 黑金雨 作词
+H.author moonik蛛蛛 作曲
+H.signature 1=B3 44
+H.tempo 160
+
+N {@rest(15)  0 0 0 0 C#4  D#4 E4 D#4@mx0 D#4@mx1 @tie(mx0, mx1) B3 C#4@mx2  C#4@mx3 @tie(mx2, mx3) 0 C#4 C#4 B3 
+C#4. G#4@mx4 G#4@mx5 @tie(mx4, mx5) G#4@mx6 G#4@mx7 - @tie(mx6, mx7)  0 0 0 0 C#4  }
+L @ @ @ @ 最轻 一 个 @ 灵 魂 @ @ 送 出 玫 瑰 星 @ 光 @ @ @ @ @ @ 最
+L @ @ @ @ 最轻 一 段 @ 目 光 @ @ 注 视 年 岁 漫 @ 长 @ @ @ @ @ @ 最
+
+N { D#4 E4 D#4@mx8 D#4@mx9 @tie(mx8, mx9) B3 C#4@mx10  C#4@mx11 - @tie(mx10, mx11) 0 0 C#4  
+D#4 E4 D#4@mx12 D#4@mx13 @tie(mx12, mx13) B3 E3@mx14  E3@mx15 @tie(mx14, mx15) F#3 - G#3@mx16  
+ G#3@mx17 @tie(mx16, mx17) 0 0 G#3 
+}
+L 轻 一 句 @ 提 问 @ @ @ @ 答 案 是 生 @ 命 的 @ 存 @ 亡@ @ @最 
+L 轻 一 根 @ 琴 弦 @@@@ 沉  默 着 致@ 命 的@声@浪@@@最
+
+N { G#3 C#4 E4 D#4@mx18  D#4@mx19 @tie(mx18, mx19) B3 0 G#3  C#4 F#4 - G#4@mx20   
+G#4@mx21 @tie(mx20, mx21) C#4 0 G#3  C#4 F#4 - G#4@mx22  G#4@mx23 @tie(mx22, mx23) C#4 - F#4@mx24  F#4@mx25 @tie(mx24, mx25) B3. E4 - }
+L  轻 一 颗 麦 @ 种 @ 由 云 帆 @ 托@ 起 @ 流 浪 至 @ 黑 @ 暗 @ 的 @ 心 脏 @
+L轻一线悬@丝 @紧握住@锋@芒@牵系着@存@亡@的@衡量
+
+N { 0 F#4 F#4 F#4. E4@mx26 E4@mx27 @tie(mx26, mx27) F#4@mx28  F#4@mx29 @tie(mx28, mx29) E4 C#4 C#4 G#3 F#4@mx30 
+F#4@mx31 @tie(mx30, mx31) F#4 F#4 G#4 G#4. C#4@mx32 C#4@mx33 @tie(mx32, mx33) C#4@mx34  C#4@mx35 - @tie(mx34, mx35) 0 0  }
+L @ 轻 轻 的 一 @ 支 @ 航 船 归 来 却 @ 被 囚 困 旧 港 @ 湾 @ @ @ @
+L @轻轻的一@枚@棋子 阻挡在@骑士前进路@上
+
+N { 0 F#4 F#4 F#4. E4@mx36 E4@mx37 @tie(mx36, mx37) F#4@mx38  F#4@mx39 @tie(mx38, mx39) E4 C#4 C#4. G#3@mx40 G#3@mx41 @tie(mx40, mx41) F#4@mx42 
+F#4@mx43 @tie(mx42, mx43) F#4 F#4 G#4 G#4. C#4@mx44 C#4@mx45 @tie(mx44, mx45) C#4@mx46  C#4@mx47 @tie(mx46, mx47) 0 C#4 C#4. B3@mx48 B3.@mx49 @tie(mx48, mx49) C#4@mx50  }
+L @ 轻 轻 的 一 @ 些 @ 落 叶 飘 零 @ 在 @ 梦 萦 故 乡 彼 @ 岸 @ @ 轻 轻 的 @ 虫
+L @轻轻的一@双@手掌 爱抚@的@婴孩不再成@长@@轻轻的@虫
+
+N { C#4@mx51 @tie(mx50, mx51) G#4 F#4@mx52 F#4.@mx53 @tie(mx52, mx53) B3@mx54 B3.@mx55 @tie(mx54, mx55) C#4@mx56  
+C#4@mx57 @tie(mx56, mx57) 0 C#4 C#4 B3@mx58 B3@mx59 @tie(mx58, mx59) C#4@mx60 
+C#4.@mx61 @tie(mx60, mx61) G#4@mx62 G#4.@mx63 @tie(mx62, mx63) F#4@mx64 F#4@mx65 @tie(mx64, mx65) E4.  D#4 - - -  }
+L @ 森 林 @ 鸣 @ 唱 @ @ 轻 轻 的 @ 鱼 @ 渡 @ 向 @ 汪 洋 @ @ @
+L@童话@里@唱@@轻轻的@鱼@ 像@宇@宙望@@
+
+N { 0 0 A#3 D#4. G#4@mx66 G#4@mx67 @tie(mx66, mx67) 0  0 E#4. E#4 A#4 A#4 D#5@mx68 
+D#5@mx69 @tie(mx68, mx69) D#5 G#4 C#5. F#4@mx70 F#4.@mx71 @tie(mx70, mx71) 0  0 0 E#4@mx72 E#4@mx73 @tie(mx72, mx73) E#4 A#4 A#4 D#5@mx74  }
+L @ @ 我 们 是 @ @ @ 轻 轻 轻 轻 摇 @ 曳 的 篝 火 @ @ @ @ 轻 @ 轻 对 天 空
+
+N { D#5@mx75 @tie(mx74, mx75) D#5@mx76 D#5@mx77 @tie(mx76, mx77) G#4. C#5 {F#4.}  
+0 0 G#4@mx78 G#4@mx79 @tie(mx78, mx79) G#4 G#4. F#4@mx80 F#4@mx81 @tie(mx80, mx81) G#4@mx82  
+G#4@mx83 @tie(mx82, mx83) F#4 D#4 D#4 A#3 G#4@mx84  G#4@mx85 @tie(mx84, mx85) G#4 G#4 A#4 A#4. D#4@mx86 D#4@mx87 @tie(mx86, mx87) D#4@mx88  }
+L @ 哼 @ 一 支 歌 @ @ 轻 @ 轻 被 谁 @ 听 @ 见 了 轻 轻 的 @ 被 随 意 熄 灭 @ 了
+
+N { D#4@mx89 @tie(mx88, mx89) 0 0 D#4. A#4 C#5@mx90  C#5@mx91 @tie(mx90, mx91) A#4 A#4 A#4 A#4. D#4@mx92 D#4@mx93 @tie(mx92, mx93) D#4@mx94  
+D#4@mx95 @tie(mx94, mx95) 0 0 D#4. A#4 C#5@mx96  C#5@mx97 @tie(mx96, mx97) A#4 A#4 A#4 A#4. D#4@mx98 D#4@mx99 @tie(mx98, mx99) D#4@mx100  }
+L @ @ @ 可 我 要 @ 重 重 将 夜 灼 @ 伤 @ @ @ 可 我 要 @ 重 重 将 夜 点 @ 燃
+
+N { D#4@mx101 @tie(mx100, mx101) 0 0 D#4 B4@mx102  B4@mx103 @tie(mx102, mx103) A#4 - A#4  0 D#4 D#4 B4@mx104  B4@mx105 @tie(mx104, mx105) A#4 - G#4@mx106  }
+L @ @ @ 更 明 @ 亮 @ 的 @ 也 曾 尘 @ 埃一样
+
+N { G#4@mx107 @tie(mx106, mx107) F#4@mx108 - -  F#4@mx109 @tie(mx108, mx109) 0 0 0  @rest(8)@mx144  G#4@mx145 A#4 A#4 A#4 A#4 D#4. D#4@mx110 
+D#4@mx111 @tie(mx110, mx111) C#4 C#4@mx112 C#4@mx113 @tie(mx112, mx113) A#3 G#4@mx114  }
+L @ 样 @ @ @ @ @ @ 轻 轻 时 间 重 重 浩 @ 荡 纪@年 轻
+
+N { G#4@mx115 @tie(mx114, mx115) A#4 A#4 A#4 A#4 D#4 D#4@mx116  D#4@mx117 @tie(mx116, mx117) C#4 A#3@mx118 A#3@mx119 @tie(mx118, mx119) 0 0  
+G#4 A#4 A#4 A#4 A#4 E#4 E#4@mx120  E#4@mx121 @tie(mx120, mx121) D#4 A#3@mx122 A#3@mx123 @tie(mx122, mx123) G#4 G#4@mx124  }
+L @ 轻 的 文 明 重 重@书写 @ @ @ 轻 轻 身 躯 重 重 对 @ 峙 黑 @ 夜 轻
+
+N { G#4@mx125 @tie(mx124, mx125) A#4 A#4 A#4 A#4 E#4 E#4@mx126  E#4.@mx127 @tie(mx126, mx127) D#4@mx128 D#4@mx129 @tie(mx128, mx129) A#3@mx130 A#3@mx131 @tie(mx130, mx131) G#4. 
+E#4. D#4@mx132 D#4@mx133 @tie(mx132, mx133) A#3  0 G#4 - E#4@mx134  }
+L @ 轻 的 人 类 重 重  @思 @想 @  向 宇 @宙 望 @  向 @ 宇
+
+N { E#4@mx135 @tie(mx134, mx135) D#4 - A#3  0 G#4 - E#4@mx136  E#4@mx137 @tie(mx136, mx137) D#4 - -  0 G#4 - E#4@mx138 
+E#4@mx139 @tie(mx138, mx139) D#4 - F#4@mx140  F#4@mx141 @tie(mx140, mx141) G#4 G#4@mx142 -  G#4@mx143 - @tie(mx142, mx143) 0@mx146 0@mx147  }
+L @ 宙 @ 望 @ 向 @ 远 @ 方 @ @ @  最@重@ 一 @ 粒 @ 微 光 @ @ @ @ @
+
+@volta(mx109, mx144, 1) @volta(mx145, mx147, 2)
+
+@text(开源地址httpsgithub.comWinMCHG31400scores)
