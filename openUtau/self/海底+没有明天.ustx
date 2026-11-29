@@ -2,7 +2,7 @@
 comment: ""
 output_dir: Vocal
 cache_dir: UCache
-ustx_version: "0.9"
+ustx_version: "0.10"
 bpm: 120
 beat_per_bar: 4
 beat_unit: 4
@@ -293,19 +293,49 @@ expressions:
     is_flag: false
     flag: ""
     skip_output_if_default: false
+  grwc:
+    name: growl (curve)
+    abbr: grwc
+    type: Curve
+    min: 0
+    max: 100
+    default_value: 0
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  rpit:
+    name: rendered pitch (masked curve)
+    abbr: rpit
+    type: MaskedCurve
+    min: 2400
+    max: 10800
+    default_value: 6000
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
+  pito:
+    name: pitch override (masked curve)
+    abbr: pito
+    type: MaskedCurve
+    min: 2400
+    max: 10800
+    default_value: 6000
+    is_flag: false
+    flag: ""
+    skip_output_if_default: false
 exp_selectors:
 - dyn
 - pitd
 - shfc
-- ene
-- velc
-- voic
-- tenc
 - genc
-- brec
+- vel
+- vol
+- atk
+- dec
+- gen
 - bre
-exp_primary: 1
-exp_secondary: 8
+exp_primary: 3
+exp_secondary: 3
 key: 10
 time_signatures:
 - bar_position: 0
@@ -315,7 +345,7 @@ tempos:
 - position: 0
   bpm: 54
 tracks:
-- singer: Aikie_ML_v201_noene
+- singer: Aikie_ML_v251a
   phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
   renderer_settings:
     renderer: DIFFSINGER
@@ -325,6 +355,9 @@ tracks:
   solo: false
   mix_fx:
     enabled: true
+    eq_enabled: true
+    comp_enabled: true
+    reverb_enabled: true
     eq_preset: warm
     comp_preset: gentle
     reverb_preset: small_room
@@ -343,8 +376,8 @@ tracks:
   pan: 0
   track_expressions: []
   voice_color_names:
-  - ""
-- singer: Aikie_ML_v201_noene
+  - Aikie
+- singer: Aikie_ML_v251a
   phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
   renderer_settings:
     renderer: DIFFSINGER
@@ -354,6 +387,9 @@ tracks:
   solo: false
   mix_fx:
     enabled: true
+    eq_enabled: true
+    comp_enabled: true
+    reverb_enabled: true
     eq_preset: off
     comp_preset: pop
     reverb_preset: off
@@ -372,7 +408,7 @@ tracks:
   pan: 0
   track_expressions: []
   voice_color_names:
-  - ""
+  - Aikie
 - phonemizer: OpenUtau.Core.DefaultPhonemizer
   renderer_settings: {}
   track_name: 伴奏
@@ -496,7 +532,7 @@ voice_parts:
     phoneme_expressions: []
     phoneme_overrides: []
   - position: 11040
-    duration: 360
+    duration: 330
     tone: 62
     lyric: 空
     pitch:
@@ -504,7 +540,7 @@ voice_parts:
       - {x: -40, y: -20, shape: io}
       - {x: 40, y: 0, shape: io}
       snap_first: true
-    vibrato: {length: 0, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
+    vibrato: {length: 75, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
     tuning: 0
     phoneme_expressions: []
     phoneme_overrides: []
@@ -1463,18 +1499,42 @@ voice_parts:
     - 15270
     - 15275
     - 15835
-    - 16965
+    - 16925
+    - 16930
+    - 16950
+    - 16955
     - 16970
     - 16975
+    - 17010
+    - 17015
+    - 17045
     - 17050
-    - 17090
+    - 17055
+    - 17060
     - 17115
     - 17125
-    - 17785
+    - 17225
+    - 17230
+    - 17255
+    - 17260
+    - 17300
+    - 17305
+    - 17315
+    - 17335
+    - 17340
+    - 17350
+    - 17815
+    - 17825
+    - 17840
     - 17845
+    - 17855
     - 17865
+    - 17870
+    - 17875
+    - 17880
     - 17890
     - 17895
+    - 17900
     - 18750
     - 18755
     - 18760
@@ -1647,16 +1707,40 @@ voice_parts:
     - 81
     - 81
     - 80
-    - 82
-    - 17
-    - 12
-    - 10
-    - 10
-    - 9
-    - 9
-    - 10
-    - 11
-    - 11
+    - 76
+    - 80
+    - 76
+    - 73
+    - 57
+    - 50
+    - 48
+    - 49
+    - 50
+    - 50
+    - 51
+    - 51
+    - 49
+    - 49
+    - 46
+    - 42
+    - 40
+    - 39
+    - 38
+    - 38
+    - 35
+    - 35
+    - 33
+    - 33
+    - 31
+    - 31
+    - 30
+    - 30
+    - 29
+    - 29
+    - 28
+    - 28
+    - 26
+    - 26
     - 31
     - 31
     - 38
@@ -2838,16 +2922,16 @@ voice_parts:
     - 11265
     - 11295
     - 11315
-    - 11320
-    - 11325
-    - 11345
-    - 11350
+    - 11330
+    - 11335
+    - 11355
+    - 11360
     - 11365
-    - 11390
-    - 11395
+    - 11385
     - 11400
     - 11405
-    - 11425
+    - 11415
+    - 11420
     - 11430
     - 11435
     - 11500
@@ -2861,8 +2945,6 @@ voice_parts:
     - 11570
     - 11595
     - 11605
-    - 11610
-    - 11625
     - 11630
     - 11635
     - 11655
@@ -4720,16 +4802,16 @@ voice_parts:
     - -11
     - 0
     - 16
+    - 15
     - 18
-    - 16
-    - -9
-    - -17
-    - -42
-    - -94
-    - -98
-    - -126
-    - 57
-    - -13
+    - 18
+    - 25
+    - 25
+    - 22
+    - 18
+    - 215
+    - 215
+    - 5
     - -24
     - -83
     - -86
@@ -4743,8 +4825,6 @@ voice_parts:
     - -21
     - 4
     - 10
-    - 8
-    - -7
     - -10
     - -8
     - 23
@@ -6606,6 +6686,62 @@ voice_parts:
     - 120
     - 100
     abbr: velc
+  - xs:
+    - 9470
+    - 9475
+    - 9495
+    - 9500
+    - 9505
+    - 9515
+    - 9525
+    - 9600
+    - 9625
+    - 9675
+    - 9700
+    - 9745
+    - 9760
+    - 9815
+    - 9825
+    - 9890
+    - 9900
+    - 10055
+    - 10065
+    - 10500
+    - 10510
+    - 10755
+    - 10765
+    - 11050
+    - 11055
+    - 11525
+    ys:
+    - 0
+    - 11
+    - 11
+    - 10
+    - 11
+    - 11
+    - 10
+    - 10
+    - 9
+    - 9
+    - 8
+    - 8
+    - 7
+    - 7
+    - 6
+    - 6
+    - 5
+    - 5
+    - 4
+    - 4
+    - 3
+    - 3
+    - 2
+    - 2
+    - 0
+    - 0
+    abbr: genc
+  masked_curves: []
 - duration: 8640
   name: 1-3
   comment: ""
@@ -8742,6 +8878,7 @@ voice_parts:
     - 100
     - 100
     abbr: velc
+  masked_curves: []
 - duration: 15360
   name: 2-1
   comment: ""
@@ -12223,6 +12360,68 @@ voice_parts:
   - xs: []
     ys: []
     abbr: shmc
+  - xs:
+    - 830
+    - 835
+    - 840
+    - 855
+    - 860
+    - 865
+    - 875
+    - 885
+    - 960
+    - 985
+    - 1035
+    - 1060
+    - 1105
+    - 1120
+    - 1175
+    - 1185
+    - 1250
+    - 1260
+    - 1415
+    - 1425
+    - 1860
+    - 1870
+    - 2115
+    - 2125
+    - 2410
+    - 2415
+    - 2520
+    - 2525
+    - 2530
+    ys:
+    - 0
+    - 0
+    - 11
+    - 11
+    - 10
+    - 11
+    - 11
+    - 10
+    - 10
+    - 9
+    - 9
+    - 8
+    - 8
+    - 7
+    - 7
+    - 6
+    - 6
+    - 5
+    - 5
+    - 4
+    - 4
+    - 3
+    - 3
+    - 2
+    - 2
+    - 0
+    - 0
+    - 0
+    - 0
+    abbr: genc
+  masked_curves: []
 - duration: 7680
   name: 2-3
   comment: ""
@@ -12692,10 +12891,23 @@ voice_parts:
     - 1030
     - 1035
     - 1040
-    - 2640
-    - 2645
+    - 2580
+    - 2585
+    - 2675
+    - 2680
+    - 2690
+    - 2720
+    - 2735
+    - 2755
+    - 2790
+    - 2795
+    - 2800
+    - 2810
+    - 2815
+    - 2825
     - 2830
     - 2835
+    - 2840
     - 2925
     - 2930
     - 2940
@@ -12753,8 +12965,21 @@ voice_parts:
     - 60
     - 50
     - 50
-    - 30
-    - 30
+    - 75
+    - 75
+    - 71
+    - 75
+    - 76
+    - 79
+    - 79
+    - 73
+    - 71
+    - 71
+    - 68
+    - 66
+    - 66
+    - 65
+    - 62
     - 41
     - 41
     - 24
@@ -14394,7 +14619,7 @@ voice_parts:
     ys: []
     abbr: shmc
   - xs:
-    - 5090
+    - 2515
     - 8260
     ys:
     - 0
@@ -14407,6 +14632,7 @@ voice_parts:
     - 100
     - 100
     abbr: velc
+  masked_curves: []
 - duration: 18510
   name: "3"
   comment: ""
@@ -14713,7 +14939,7 @@ voice_parts:
     phoneme_expressions: []
     phoneme_overrides: []
   - position: 7680
-    duration: 480
+    duration: 420
     tone: 62
     lyric: 絮
     pitch:
@@ -14731,7 +14957,7 @@ voice_parts:
     lyric: 来
     pitch:
       data:
-      - {x: -40, y: -50, shape: io}
+      - {x: -40, y: 0, shape: io}
       - {x: 40, y: 0, shape: io}
       snap_first: true
     vibrato: {length: 0, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
@@ -14752,7 +14978,7 @@ voice_parts:
     phoneme_expressions: []
     phoneme_overrides: []
   - position: 8640
-    duration: 480
+    duration: 420
     tone: 62
     lyric: 及
     pitch:
@@ -14770,7 +14996,7 @@ voice_parts:
     lyric: 来
     pitch:
       data:
-      - {x: -40, y: -50, shape: io}
+      - {x: -40, y: 0, shape: io}
       - {x: 40, y: 0, shape: io}
       snap_first: true
     vibrato: {length: 0, period: 175, depth: 25, in: 10, out: 10, shift: 0, drift: 0, vol_link: 0}
@@ -15066,6 +15292,67 @@ voice_parts:
   curves:
   - xs:
     - -375
+    - 1395
+    - 1400
+    - 1405
+    - 1540
+    - 1655
+    - 1665
+    - 1680
+    - 1740
+    - 1760
+    - 1765
+    - 1780
+    - 1795
+    - 1800
+    - 1805
+    - 1815
+    - 1820
+    - 1825
+    - 1830
+    - 4295
+    - 4300
+    - 4315
+    - 4320
+    - 4325
+    - 4335
+    - 4365
+    - 4375
+    - 4385
+    - 4395
+    - 4405
+    - 4420
+    - 4425
+    - 4435
+    - 4440
+    - 4925
+    - 4960
+    - 4980
+    - 4985
+    - 5065
+    - 5135
+    - 5155
+    - 5170
+    - 5175
+    - 6210
+    - 6215
+    - 6235
+    - 6240
+    - 8115
+    - 8120
+    - 8125
+    - 8210
+    - 8215
+    - 8240
+    - 8250
+    - 8280
+    - 8295
+    - 8305
+    - 8310
+    - 8340
+    - 8345
+    - 8530
+    - 8535
     - 13870
     - 13875
     - 14175
@@ -15074,6 +15361,67 @@ voice_parts:
     - 14190
     - 16560
     ys:
+    - 50
+    - 50
+    - 39
+    - 33
+    - 33
+    - 23
+    - 23
+    - 21
+    - 21
+    - 24
+    - 24
+    - 29
+    - 31
+    - 33
+    - 33
+    - 37
+    - 38
+    - 40
+    - 50
+    - 50
+    - 60
+    - 61
+    - 62
+    - 62
+    - 64
+    - 64
+    - 65
+    - 67
+    - 67
+    - 69
+    - 69
+    - 70
+    - 70
+    - 72
+    - 72
+    - 66
+    - 65
+    - 63
+    - 63
+    - 57
+    - 56
+    - 56
+    - 67
+    - 67
+    - 59
+    - 59
+    - 50
+    - 50
+    - 37
+    - 32
+    - 32
+    - 37
+    - 37
+    - 39
+    - 39
+    - 40
+    - 41
+    - 43
+    - 44
+    - 46
+    - 46
     - 50
     - 50
     - 89
@@ -18394,6 +18742,7 @@ voice_parts:
   - xs: []
     ys: []
     abbr: shmc
+  masked_curves: []
 - duration: 7680
   name: New Part
   comment: ""
@@ -18401,6 +18750,7 @@ voice_parts:
   position: 0
   notes: []
   curves: []
+  masked_curves: []
 - duration: 8160
   name: 1-2
   comment: ""
@@ -19073,8 +19423,24 @@ voice_parts:
   curves:
   - xs:
     - 505
+    - 3835
+    - 3840
+    - 3890
+    - 3925
+    - 3935
+    - 3940
+    - 4180
+    - 4185
     - 7755
     ys:
+    - 50
+    - 50
+    - 20
+    - 20
+    - 22
+    - 22
+    - 24
+    - 24
     - 50
     - 50
     abbr: dyn
@@ -19100,8 +19466,22 @@ voice_parts:
     abbr: pitd
   - xs:
     - 455
+    - 3830
+    - 3835
+    - 4145
+    - 4155
+    - 4165
+    - 4195
+    - 4200
     - 8000
     ys:
+    - 20
+    - 20
+    - -227
+    - -227
+    - -208
+    - -202
+    - -202
     - 20
     - 20
     abbr: shfc
@@ -19111,6 +19491,7 @@ voice_parts:
   - xs: []
     ys: []
     abbr: shmc
+  masked_curves: []
 - duration: 8640
   name: 2-2
   comment: ""
@@ -19809,8 +20190,18 @@ voice_parts:
   curves:
   - xs:
     - 315
+    - 3825
+    - 3830
+    - 3845
+    - 4180
+    - 4185
     - 8845
     ys:
+    - 50
+    - 50
+    - 23
+    - 23
+    - 24
     - 50
     - 50
     abbr: dyn
@@ -19830,8 +20221,24 @@ voice_parts:
     - 0
     - 0
     abbr: pitd
-  - xs: []
-    ys: []
+  - xs:
+    - 3625
+    - 3820
+    - 3825
+    - 4125
+    - 4130
+    - 4190
+    - 4195
+    - 4350
+    ys:
+    - 20
+    - 20
+    - -152
+    - -152
+    - -158
+    - -158
+    - 20
+    - 20
     abbr: shfc
   - xs: []
     ys: []
@@ -19847,6 +20254,7 @@ voice_parts:
     - 30
     - 0
     abbr: shmc
+  masked_curves: []
 - duration: 7950
   name: New Part
   comment: ""
@@ -19854,6 +20262,7 @@ voice_parts:
   position: 101760
   notes: []
   curves: []
+  masked_curves: []
 wave_parts:
 - name: 1_海底_(Instrumental).flac
   comment: ""
