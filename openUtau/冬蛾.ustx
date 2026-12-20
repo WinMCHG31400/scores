@@ -314,7 +314,7 @@ tracks:
   track_expressions: []
   voice_color_names:
   - ""
-- singer: Aikie_ML_v201
+- singer: Aikie_ML_v251a
   phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
   renderer_settings:
     renderer: DIFFSINGER
@@ -326,7 +326,7 @@ tracks:
   pan: 0
   track_expressions: []
   voice_color_names:
-  - ""
+  - Aikie
 - phonemizer: OpenUtau.Core.DefaultPhonemizer
   renderer_settings: {}
   track_name: Track3
